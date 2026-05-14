@@ -1,4 +1,4 @@
-module github.com/octoberswimmer/go-tree-sitter-sfapex
+module github.com/alex-shekhter/go-tree-sitter-sfapex
 
 go 1.19
 

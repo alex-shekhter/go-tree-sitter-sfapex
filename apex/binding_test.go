@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/octoberswimmer/go-tree-sitter-sfapex/apex"
+	"github.com/alex-shekhter/go-tree-sitter-sfapex/apex"
 	sitter "github.com/smacker/go-tree-sitter"
 	"github.com/stretchr/testify/assert"
 )
